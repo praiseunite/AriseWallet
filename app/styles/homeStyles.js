@@ -1,115 +1,116 @@
-import { StyleSheet } from 'react-native';
+import { StyleSheet, Dimensions } from "react-native";
+
+const { width, height } = Dimensions.get("window");
 
 const styles = StyleSheet.create({
-    container: {
-        flex: 1,
-        backgroundColor: '#000',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        paddingHorizontal: 20,
-        paddingVertical: 40,
-    },
+  container: {
+    flex: 1,
+    backgroundColor: "#000000",
+    justifyContent: "space-between",
+    alignItems: "center",
+    paddingHorizontal: 20,
+    paddingTop: 40,
+    paddingBottom: 40,
+  },
 
-    background: {
-        flex: 1,
-        width: 484,
-        height: 484,
-        opacity: 0.4,
-        justifyContent: 'center',
-        alignItems: 'center',
-    },
+  topContainer: {
+    flex: 0.3,
+    justifyContent: "center",
+    alignItems: "center",
+    width: "100%",
+    position: "relative",
+  },
 
-    overlay: {
-        ...StyleSheet.absoluteFillObject,
-        backgroundColor: 'rgba(0,0,0,0.4)',
-    },
+  background: {
+    position: "absolute",
+    left: -60,
+    top: 35,
+    width: 454.48,
+    height: 494,
+    opacity: 0.35,
+    justifyContent: "center",
+    alignItems: "center",
+  },
 
-    contentWrapper: {
-        position: 'absolute', // so it sits on top of background + overlay
-        justifyContent: 'center',
-        alignItems: 'center',
-        width: '90%',
-    },
+  overlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: "rgba(0,0,0,0.1)",
+  },
 
+  contentWrapper: {
+    position: "absolute",
+    left: 20,
+    top: 424,
+    width: 336,
+    height: 96,
+    justifyContent: "flex-start",
+    alignItems: "flex-start",
+    backgroundColor: "transparent",
+  },
 
-    contentText: {
-        width: 336,
-        height: 96,
-        top: 424,
-        opacity: 1,
+  contentText: {
+    fontSize: 39,
+    fontWeight: "600",
+    lineHeight: 46,
+    letterSpacing: 0,
+    color: "#ffffff",
+    textAlign: "left",
+    width: "100%",
+  },
 
-        fontStyle: 'SF Pro Rounded',
-        fontWeight: '600',
-        fontSize: 40,
-        lineHeight: 40,
-        letterSpacing: 0,
-        color: '#fff',
-        textAlign: 'left',
-    },
+  bottomLayout: {
+    flex: 0.35,
+    flexDirection: "column",
+    justifyContent: "flex-start",
+    width: "100%",
+    paddingHorizontal: 2,
+    gap: 14,
+    paddingTop: 150,
+  },
 
-    bottomLayout: {
-        width: 336,
-        height: 171,
-        position: 'absolute',
-        top: 584,
-        left: 20,
-        opacity: 1,
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        gap: 27,
-    },
+  bottomText: {
+    fontSize: 13,
+    fontWeight: "400",
+    lineHeight: 19,
+    letterSpacing: 0,
+    textAlign: "left",
+    color: "#999999",
+    marginBottom: 16,
+  },
 
-    bottomText: {
-        width: 336,
-        height: 34,
-        fontStyle: 'SF Pro Rounded',
-        fontWeight: '400',
-        fontSize: 14,
-        lineHeight: 14,
-        letterSpacing: 0,
-        textAlign: 'left',
-        color: '#fff',
-    },
+  primaryButton: {
+    backgroundColor: "#FF6B00",
+    borderRadius: 30,
+    paddingVertical: 14,
+    paddingHorizontal: 24,
+    justifyContent: "center",
+    alignItems: "center",
+    width: "100%",
+    height: 52,
+  },
+  primaryButtonText: {
+    fontWeight: "600",
+    fontSize: 16,
+    color: "#ffffff",
+    textAlign: "center",
+  },
 
-    primaryButton: {
-        width: 336,
-        height: 49,
-        backgroundColor: '#FF6B00',
-        borderRadius: 9999,
-        opacity: 1,
-        justifyContent: 'center',
-        alignItems: 'center',
-        paddingTop: 16,
-        paddingRight: 71,
-        paddingBottom: 16,
-        paddingLeft: 71,
-    },
-    primaryButtonText: {
-        fontFamily: 'SF Pro Rounded',
-        fontWeight: '600',
-        fontSize: 16,
-        color: '#fff',
-    },
-
-    secondaryButton: {
-        width: 336,
-        height: 49,
-        backgroundColor: '#1C1C1C',
-        borderRadius: 9999,
-        opacity: 1,
-        alignItems: 'center',
-        paddingTop: 16,
-        paddingRight: 71,
-        paddingBottom: 16,
-        paddingLeft: 71,
-    },
-    secondaryButtonText: {
-        fontFamily: 'SF Pro Rounded',
-        fontWeight: '600',
-        fontSize: 16,
-        color: '#fff',
-    },
-
-})
+  secondaryButton: {
+    backgroundColor: "#1a1a1a",
+    borderRadius: 30,
+    paddingVertical: 14,
+    paddingHorizontal: 24,
+    justifyContent: "center",
+    alignItems: "center",
+    width: "100%",
+    height: 52,
+  },
+  secondaryButtonText: {
+    fontWeight: "500",
+    fontSize: 16,
+    color: "#ffffff",
+    textAlign: "center",
+  },
+});
 
 export default styles;
